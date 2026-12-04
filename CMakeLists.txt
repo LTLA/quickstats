@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.24)
 
 project(
     quickstats
-    VERSION 0.2.2
+    VERSION 0.2.3
     DESCRIPTION "Quickly compute simple statistics"
     LANGUAGES CXX
 )

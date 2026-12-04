@@ -8,6 +8,7 @@
 #include <optional>
 #include <cassert>
 #include <limits>
+#include <algorithm>
 
 #include "sanisizer/sanisizer.hpp"
 

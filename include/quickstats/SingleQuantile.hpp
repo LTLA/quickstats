@@ -9,6 +9,7 @@
 #include <limits>
 #include <cstddef>
 #include <vector>
+#include <algorithm>
 
 #include "sanisizer/sanisizer.hpp"
 
